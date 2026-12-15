@@ -3,7 +3,7 @@
 Atualmente desenvolvo projetos utilizando principalmente as Tecnologias:
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,Angular,SQL,html,css" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,html,css" />
 </p>
 
 
